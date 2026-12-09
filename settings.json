@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
+    "ip": "brothersunstable.aternos.me",
+    "port": 33221,
     "version": "1.21.1"
   },
   "position": {
